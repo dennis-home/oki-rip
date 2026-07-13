@@ -2,7 +2,19 @@
   "manifestVersion": 5,
   "id": "com.oki.rasterpro",
   "name": "OKI Raster Pro",
-  "version": "1.1.0",
-  "host": {"app":"PS","minVersion":"25.0.0"},
-  "entrypoints":[{"type":"panel","id":"main","label":{"default":"OKI Raster Pro"},"main":"index.html"}]
+  "version": "1.4.0",
+  "host": {
+    "app": "PS",
+    "minVersion": "27.0.0"
+  },
+  "entrypoints": [
+    {
+      "type": "panel",
+      "id": "main",
+      "label": {
+        "default": "OKI Raster Pro"
+      },
+      "main": "index.html"
+    }
+  ]
 }
